@@ -7,7 +7,7 @@ function checkFileExists(relPath) {
   if (!relPath) return true;
   if (relPath.startsWith('http://') || relPath.startsWith('https://') || relPath.startsWith('//') || 
       relPath.startsWith('#') || relPath.startsWith('mailto:') || relPath.startsWith('tel:') || 
-      relPath.startsWith('javascript:') || relPath.startsWith('data:') || relPath.startsWith('vbscript:')) {
+      relPath.startsWith('javascript:') || relPath.startsWith('data:')) {
     return true;
   }
   // Ignore dynamic template literals inside inline script tags
